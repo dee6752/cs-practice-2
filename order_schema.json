@@ -1,0 +1,75 @@
+{
+  "$defs": {
+    "MealItem": {
+      "additionalProperties": false,
+      "properties": {
+        "dish_id": {
+          "enum": [
+            "pasta",
+            "rice",
+            "soup",
+            "salad"
+          ],
+          "title": "Dish Id",
+          "type": "string"
+        },
+        "portion_size": {
+          "enum": [
+            "small",
+            "regular",
+            "large"
+          ],
+          "title": "Portion Size",
+          "type": "string"
+        },
+        "cutlery": {
+          "enum": [
+            true,
+            false
+          ],
+          "title": "Cutlery",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "dish_id",
+        "portion_size",
+        "cutlery"
+      ],
+      "title": "MealItem",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "items": {
+      "items": {
+        "$ref": "#/$defs/MealItem"
+      },
+      "title": "Items",
+      "type": "array"
+    },
+    "needs_clarification": {
+      "title": "Needs Clarification",
+      "type": "boolean"
+    },
+    "clarification_question": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Clarification Question"
+    }
+  },
+  "required": [
+    "items",
+    "needs_clarification",
+    "clarification_question"
+  ],
+  "title": "OrderExtraction",
+  "type": "object"
+}
