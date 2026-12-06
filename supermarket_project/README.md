@@ -49,4 +49,8 @@ python src/make_charts.py
 
 ## Дашборд
 
-После создания дашборда добавьте публичную ссылку в `dashboard/LINK.txt` и скриншот в `dashboard/dashboard.png`.
+Публичная ссылка: https://datalens.yandex/4l91pw3v78lun?_share_link=public
+
+Скриншот: `dashboard/dashboard.png`.
+
+![Дашборд DataLens](dashboard/dashboard.png)
