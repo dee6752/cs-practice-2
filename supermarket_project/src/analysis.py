@@ -73,12 +73,10 @@ def main():
     worst_city = min(city_totals, key=city_totals.get)
     average_check = average(revenues)
 
-    city_names = sorted(city_totals)
+    city_names = sorted(city_totals, key=lambda city: city_totals[city], reverse=True)
     if len(city_names) >= 2:
-        first_city = city_names[0]
-        second_city = city_names[1]
-        city_comparison = (f"Сравнение городов: {first_city} — {city_totals[first_city]:.2f}; "
-                           f"{second_city} — {city_totals[second_city]:.2f}.")
+        city_parts = [f"{city} — {city_totals[city]:.2f}" for city in city_names]
+        city_comparison = "Сравнение городов: " + "; ".join(city_parts) + "."
     else:
         city_comparison = "Для сравнения недостаточно городов."
 
