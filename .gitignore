@@ -1,0 +1,20 @@
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+
+# Виртуальные окружения
+.venv/
+.venv-1/
+
+# Сгенерированные графики в корне
+/charts/
+
+# Результаты лабораторных
+frontirs/output/
+frontirs/output_ollama/
+frontirs/output*.zip
