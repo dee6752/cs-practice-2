@@ -1,0 +1,61 @@
+{
+  "export_version": "1.0",
+  "exported_at": "2026-12-08T00:00:00+03:00",
+  "source": "Yandex DataLens",
+  "dashboard": {
+    "name": "Supermarket Sales Dashboard",
+    "url": "https://datalens.yandex/4l91pw3v78lun?_share_link=public",
+    "description": "Анализ продаж супермаркета: выручка по категориям, месяцам и городам",
+    "widgets": [
+      {
+        "type": "bar",
+        "title": "Выручка по категориям",
+        "x": "Product line",
+        "y": "SUM(Revenue)"
+      },
+      {
+        "type": "line",
+        "title": "Выручка по месяцам",
+        "x": "Month",
+        "y": "SUM(Revenue)"
+      },
+      {
+        "type": "pie",
+        "title": "Доля категорий в выручке",
+        "dimension": "Product line",
+        "measure": "SUM(Revenue)"
+      },
+      {
+        "type": "table",
+        "title": "Сводная таблица",
+        "columns": ["City", "Product line", "SUM(Revenue)", "AVG(Rating)"]
+      }
+    ],
+    "filters": ["City", "Product line"]
+  },
+  "data": {
+    "source": "data/source.csv",
+    "origin": "https://raw.githubusercontent.com/plotly/datasets/master/supermarket_Sales.csv",
+    "rows": 1000,
+    "fields": [
+      "Invoice ID", "Branch", "City", "Customer type", "Gender",
+      "Product line", "Unit price", "Quantity", "Tax 5%", "Total",
+      "Date", "Time", "Payment", "cogs", "gross margin percentage",
+      "gross income", "Rating"
+    ]
+  },
+  "calculated_fields": [
+    {"name": "Revenue", "formula": "[Unit price] * [Quantity]"},
+    {"name": "Month", "formula": "DATETRUNC([Date], \"month\")"}
+  ],
+  "summary": {
+    "total_revenue": 307587.38,
+    "top_category": "Food and beverages",
+    "top_category_revenue": 53471.28,
+    "top_month": "2019-01",
+    "top_month_revenue": 110754.16,
+    "top_city": "Naypyitaw",
+    "top_city_revenue": 105303.53,
+    "avg_receipt": 307.59
+  }
+}
