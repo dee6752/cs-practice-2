@@ -4,7 +4,7 @@
   "source": "Yandex DataLens",
   "dashboard": {
     "name": "Supermarket Sales Dashboard",
-    "url": "https://datalens.yandex/4l91pw3v78lun?_share_link=public",
+    "url": "https://datalens.yandex.ru/4l91pw3v78lun?_share_link=public",
     "description": "Анализ продаж супермаркета: выручка по категориям, месяцам и городам",
     "widgets": [
       {

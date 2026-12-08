@@ -49,7 +49,7 @@ python src/make_charts.py
 
 ## Дашборд
 
-Публичная ссылка: https://datalens.yandex/4l91pw3v78lun?_share_link=public
+Публичная ссылка: https://datalens.yandex.ru/4l91pw3v78lun?_share_link=public
 
 Скриншот: `dashboard/dashboard.png`.
 
