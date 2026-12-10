@@ -18,3 +18,9 @@ __pycache__/
 frontirs/output/
 frontirs/output_ollama/
 frontirs/output*.zip
+
+# Кэш Hugging Face и скачанные данные
+frontirs/Python_script/
+
+# Служебные файлы Playwright MCP
+.playwright-mcp/
